@@ -1,0 +1,5 @@
+aspek,n,accuracy,macro_f1,weighted_f1
+keamanan_pangan,62,0.79,0.666,0.789
+kualitas_makanan,44,0.682,0.638,0.671
+lainnya,6,0.833,0.303,0.909
+pelaksanaan_program,221,0.828,0.787,0.827
