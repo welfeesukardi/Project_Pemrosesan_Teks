@@ -1,0 +1,3 @@
+model,jumlah_topik,jumlah_dokumen,coherence_cv
+LDA (lda_stop_stem),4,8000,0.4506
+BERTopic (MiniLM + UMAP + KMeans + c-TF-IDF),15,9077,0.62
