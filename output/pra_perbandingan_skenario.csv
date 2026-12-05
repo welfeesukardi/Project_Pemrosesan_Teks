@@ -1,0 +1,5 @@
+skenario,ukuran_kosakata,kata_muncul_1x,rata2_token_per_tweet,tweet_kosong
+lda_dasar,17698,9134,21.3,0
+lda_stop,17071,9067,11.1,111
+lda_stem,12865,6611,21.3,0
+lda_stop_stem,12521,6608,10.7,122
