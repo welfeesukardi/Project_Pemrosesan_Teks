@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS and Office temp files
+.DS_Store
+Thumbs.db
+~$*.xlsx
+
+# Large fine-tuned model weights (generated when USE_CACHE = False)
+output/model_indobert_mbg/
+
+# Scraper intermediate progress file
+Dataset_MBG_Berkualitas_Progress.csv

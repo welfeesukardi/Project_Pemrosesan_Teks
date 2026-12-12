@@ -1,0 +1,27 @@
+# Core data & visualization
+pandas
+numpy
+matplotlib
+seaborn
+openpyxl
+
+# Indonesian text preprocessing & classical NLP
+emoji
+Sastrawi
+scikit-learn
+gensim
+
+# Topic modeling & transformer sentiment analysis
+bertopic
+sentence-transformers
+umap-learn
+torch
+transformers
+
+# Notebook execution
+jupyter
+nbconvert
+
+# Optional: X/Twitter scraping (notebook/scrap.ipynb)
+playwright
+nest-asyncio
