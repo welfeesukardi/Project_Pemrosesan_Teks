@@ -1,2 +1,4 @@
 model,skema_validasi,n_sampel,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
-indobenchmark/indobert-base-p1,Stratified 5-Fold CV (OOF),333,0.8018,0.7708,0.7434,0.7553,0.8
+IndoBERT (indobenchmark/indobert-base-p1),Stratified 5-Fold CV (OOF),333,0.8018,0.7708,0.7434,0.7553,0.8
+Baseline: TF-IDF + Linear SVM,Stratified 5-Fold CV (OOF),333,0.7538,0.756,0.6786,0.7077,0.7482
+Baseline: TF-IDF + Logistic Regression,Stratified 5-Fold CV (OOF),333,0.7508,0.7257,0.6802,0.6984,0.7475

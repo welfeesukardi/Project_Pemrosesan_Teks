@@ -1,5 +1,5 @@
-sumber,Data mentah,Teks kosong,Hanya mention/URL/simbol,Duplikat,Data unik,Proporsi data unik (%)
-code_scraper,1625,0,0,5,1620,17.4
-web_scraper,2501,592,7,1380,522,5.6
-mendeley_data,7462,0,0,308,7154,77.0
-Total,11588,592,7,1693,9296,100.0
+sumber,Data mentah,Teks kosong,Hanya mention/URL/simbol,Duplikat,Data unik,Bukan ID,Non-MBG,Data final,Proporsi final (%)
+code_scraper,1625,0,0,5,1620,0,0,1620,17.6
+web_scraper,2501,592,7,1380,522,0,0,522,5.7
+mendeley_data,7462,0,0,308,7154,19,51,7084,76.8
+Total,11588,592,7,1693,9296,19,51,9226,100.0
