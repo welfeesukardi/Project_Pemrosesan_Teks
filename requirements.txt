@@ -3,6 +3,7 @@ pandas
 numpy
 matplotlib
 seaborn
+wordcloud
 openpyxl
 
 # Indonesian text preprocessing & classical NLP
